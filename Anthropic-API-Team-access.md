@@ -1,4 +1,4 @@
-1. Go to console.anthropic.com
+1. Go to https://console.anthropic.com
 2. Create Organization
 
 <img width="1102" height="561" alt="image" src="https://github.com/user-attachments/assets/1f564827-2d32-4b9c-9d60-3bf5683292e9" />
